@@ -1,0 +1,6 @@
+# Inherit from the model you want to use
+FROM gemma4:e4b
+
+# Set the parameter to offload layers to the GPU
+# A high number like 999 tells Ollama to offload as many layers as possible.
+PARAMETER num_gpu 20
